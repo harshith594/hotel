@@ -1,0 +1,42 @@
+.bg-container{
+    background-color: whitesmoke;
+}
+.head{
+    background-color:navy;
+    text-align: center;
+    color: white;
+}
+.epara{
+    text-align: center;
+}
+button{
+    background-color: white;
+    border: white;
+    color: navy;
+}
+.btns{
+    background-color: white;
+    text-align: center;
+    border-radius: 20px;
+}
+.options{
+    color: navy;
+}
+.green{
+    color: green;
+}
+.bg{
+    background-color: white;
+    border-radius: 20px;
+}
+.pics{
+    width: 300px;
+    border-radius: 20px;
+}
+.link{
+    display: block;
+    text-align: center;
+}
+button:active{
+    color: red;
+}
